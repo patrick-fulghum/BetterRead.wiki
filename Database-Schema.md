@@ -4,7 +4,7 @@ id:int, username:str, password_digest:str, session_token:str, profile_image_url:
 
 Books:
 
-id:int, title:str, description:str, price:int, rating:int, genre:str, author_id:int, ISBN:str, Illustrator:str, cover_image_url:str
+id:int, title:str, description:str, price:int, rating:int, genre:str, author_id:int, ISBN:str, cover_image_url:str
 
 Follows:
 
@@ -13,3 +13,7 @@ id:int, user_id:int, author_id:int
 Authors:
 
 id:int, name:str, website:str, genre:str, influences:str, brief:str, profile_image_url:str
+
+Bookshelves:
+
+name:string, feature:boolean, sortable:boolean, sticky:boolean, exclusive:boolean, recs:boolean owner_id:int
