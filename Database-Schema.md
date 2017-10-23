@@ -17,3 +17,7 @@ id:int, name:str, website:str, genre:str, influences:str, brief:str, profile_ima
 Bookshelves:
 
 name:string, feature:boolean, sortable:boolean, sticky:boolean, exclusive:boolean, recs:boolean owner_id:int
+
+Reviews:
+
+id:int, book_id:int, reviewer_id:int, title:string body:string
