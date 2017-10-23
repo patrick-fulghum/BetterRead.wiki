@@ -48,7 +48,9 @@
 
         id: 1
 
-        books: [1]
+        books: []
+
+        name: to-read
 
       }
 
@@ -57,6 +59,10 @@
   },
 
   ui: {
+
+    dropdowns: [browse, community],
+
+    forms: [newBook, importBook],
 
   },
 
